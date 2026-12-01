@@ -2249,7 +2249,7 @@ __metadata:
     lodash-es: "npm:^4.18.1"
     ress: "npm:^6.0.0"
     sass: "npm:^1.108.2"
-    tabbable: "npm:^6.5.1"
+    tabbable: "npm:^6.5.2"
     typescript: "npm:@typescript/typescript6@^6.0.2"
     unplugin-dts: "npm:^1.1.2"
     vite: "npm:^8.4.0"
@@ -4401,7 +4401,7 @@ __metadata:
     regenerator-runtime: "npm:^0.14.1"
     ress: "npm:^6.0.0"
     sass: "npm:^1.108.2"
-    tabbable: "npm:^6.5.1"
+    tabbable: "npm:^6.5.2"
     typescript: "npm:@typescript/typescript6@^6.0.2"
     unplugin-dts: "npm:^1.1.2"
     vite: "npm:^8.4.0"
@@ -7222,10 +7222,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tabbable@npm:^6.5.1":
-  version: 6.5.1
-  resolution: "tabbable@npm:6.5.1"
-  checksum: 10/8952617afb99d377128c4a328642ff69e8ed8b5682b379e8883b94facc4e3c3ab84227e48a015bf26a130c813e73533e206abe5891c99c7980dfb61fbcbc0720
+"tabbable@npm:^6.5.2":
+  version: 6.5.2
+  resolution: "tabbable@npm:6.5.2"
+  checksum: 10/262b307589c4d9ab0f64d777ddcf1012e8d731ce16ac659329735b53deb6b441ceaf3ed9351bbcb04bb300ba424d0256248fae404497839d9541e8972cbbeafe
   languageName: node
   linkType: hard
 
