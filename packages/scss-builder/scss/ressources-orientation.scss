@@ -1,0 +1,108 @@
+@use 'sass:map';
+@use 'sass:meta';
+
+@use 'pkg:@gip-recia/ui/core/variables' as *;
+@use 'pkg:@gip-recia/ui/functions' as *;
+@use 'pkg:@gip-recia/ui/mixins' as *;
+
+#ressources-orientation {
+  @include meta.load-css('pkg:ress/dist/ress.min.css');
+  @include meta.load-css('pkg:@gip-recia/ui/core/typo');
+  @include meta.load-css('pkg:@gip-recia/ui/components/buttons');
+
+  p,
+  blockquote,
+  ul,
+  ol,
+  .table-container {
+    &:not(:last-child) {
+      margin-bottom: 1em !important;
+    }
+  }
+
+  ul,
+  ol {
+    margin-left: 2em;
+
+    > li:not(:last-child) {
+      margin-bottom: 0.5em;
+    }
+  }
+
+  h2 {
+    color: var(--#{$prefix}primary);
+  }
+
+  article {
+    border-radius: 10px;
+    background-color: var(--#{$prefix}body-bg);
+    box-shadow: var(--#{$prefix}shadow-neutral) HEXToRGBA($black, 0.1);
+    padding: 20px;
+    position: relative;
+    outline-color: transparent;
+    transition:
+      outline 0.15s ease-out,
+      box-shadow 0.15s ease-out;
+
+    > h3 {
+      transition: color 0.15s ease-out;
+
+      > a {
+        @include unstyled-link;
+
+        &::before {
+          content: '';
+          position: absolute;
+          inset: 0;
+          z-index: 1;
+          border-radius: 10px;
+        }
+
+        &:focus-visible {
+          outline: none;
+        }
+      }
+    }
+
+    > svg {
+      position: absolute;
+      bottom: 16px;
+      right: 16px;
+      width: 100px;
+      height: 100px;
+      color: HEXToRGBA($black, 0.2);
+      opacity: 0.1;
+      backdrop-filter: blur(1.5px);
+    }
+
+    &:hover,
+    &:has(:focus-visible) {
+      outline: 2px solid var(--#{$prefix}primary);
+      box-shadow: var(--#{$prefix}shadow-hover) HEXToRGBA(var(--#{$prefix}primary), 0.2);
+
+      > h3 {
+        color: var(--#{$prefix}primary);
+      }
+    }
+
+    @media (hover: none) or (pointer: coarse) {
+      > h3 {
+        color: var(--#{$prefix}primary);
+      }
+    }
+  }
+
+  .articles {
+    display: grid;
+    gap: 16px;
+    grid-auto-rows: 1fr;
+
+    @media (width >= map.get($grid-breakpoints, md)) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (width >= map.get($grid-breakpoints, lg)) {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+}
