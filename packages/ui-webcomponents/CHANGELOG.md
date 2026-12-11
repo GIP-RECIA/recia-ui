@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.21.1](https://github.com/GIP-RECIA/recia-ui/compare/ui-webcomponents/v1.21.0...ui-webcomponents/v1.21.1) (2026-12-11)
+
+### Features
+
+* **header:** add missing fetch timeout ([c3c1f34](https://github.com/GIP-RECIA/recia-ui/commit/c3c1f34baa06750d78d3173b79affe115a28ea17))
+* **pronote:** add teacher ([2f6e5b4](https://github.com/GIP-RECIA/recia-ui/commit/2f6e5b4201165dd2118af5a762a759482f449875))
+
 ## [1.21.0](https://github.com/GIP-RECIA/recia-ui/compare/ui-webcomponents/v1.20.0...ui-webcomponents/v1.21.0) (2026-11-03)
 
 ### Features
