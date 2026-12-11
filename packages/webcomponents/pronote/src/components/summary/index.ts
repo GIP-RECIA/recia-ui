@@ -69,7 +69,7 @@ export class ReciaPronoteSummary extends LitElement {
       [SummaryItem.Devoirs]: plurial
         ? msg(str`Devoir à faire`)
         : msg(str`Devoirs à faire`),
-      [SummaryItem.MessagesNonLu]: plurial
+      [SummaryItem.MessagesNonLus]: plurial
         ? msg(str`Message non lu`)
         : msg(str`Messages non lus`),
       [SummaryItem.PunitionsEtSanctions]: plurial
@@ -84,6 +84,9 @@ export class ReciaPronoteSummary extends LitElement {
       [SummaryItem.EvaluationsDeCompetences]: plurial
         ? msg(str`Évaluation en cours`)
         : msg(str`Évaluations en cours`),
+      [SummaryItem.DocumentsCasierNonLus]: plurial
+        ? msg(str`Document casier non lu`)
+        : msg(str`Documents casier non lus`),
     }
   }
 

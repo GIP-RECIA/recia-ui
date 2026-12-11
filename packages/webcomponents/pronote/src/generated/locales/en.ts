@@ -25,8 +25,10 @@
 'sc4f308473f4d9cbf': str`Visits to the infirmary`,
 'sd8f8d43899ca2ab2': str`Homework to do`,
 'sde69ffbd6db923f7': str`Homework to do`,
+'se2eccefeb274ec63': str`Unread record document`,
 'se34905521fa3229d': str`Pronote summary`,
 'se67ae86332ee7cb8': str`Error`,
 'secef9e2d181a0c11': str`Unread information`,
+'sf9229830eb2055cb': str`Unread record documents`,
     };
   

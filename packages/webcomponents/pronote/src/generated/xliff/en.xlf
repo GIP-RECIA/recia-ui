@@ -78,6 +78,14 @@
   <source>Informations non lus</source>
   <target>Unread information</target>
 </trans-unit>
+<trans-unit id="se2eccefeb274ec63">
+  <source>Document casier non lu</source>
+  <target>Unread record document</target>
+</trans-unit>
+<trans-unit id="sf9229830eb2055cb">
+  <source>Documents casier non lus</source>
+  <target>Unread record documents</target>
+</trans-unit>
 </body>
 </file>
 </xliff>

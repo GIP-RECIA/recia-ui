@@ -23,9 +23,10 @@ export interface UserSummary {
 export enum SummaryItem {
   AbsencesEtRetards = 'absencesEtRetards',
   Devoirs = 'devoirs',
-  MessagesNonLu = 'messagesNonLu',
+  MessagesNonLus = 'messagesNonLus',
   PunitionsEtSanctions = 'punitionsEtSanctions',
   VisitesInfirmerie = 'visitesInfirmerie',
   InformationsNonLues = 'informationsNonLues',
   EvaluationsDeCompetences = 'evaluationsDeCompetences',
+  DocumentsCasierNonLus = 'documentsCasierNonLus',
 }
